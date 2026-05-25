@@ -1,0 +1,68 @@
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\appsettings.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.staticwebassets.runtime.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.staticwebassets.endpoints.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.exe
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.deps.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.runtimeconfig.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.pdb
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.AssemblyInfo.cs
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.RazorAssemblyInfo.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.RazorAssemblyInfo.cs
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\bundle\EjercicioRazorPag40_20253446.styles.css
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\projectbundle\EjercicioRazorPag40_20253446.bundle.scp.css
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\refint\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.pdb
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.genruntimeconfig.cache
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\ref\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Codex\2026-05-20\quiero-que-act-es-como-un\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\appsettings.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.staticwebassets.endpoints.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.staticwebassets.runtime.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.exe
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.deps.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.runtimeconfig.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\bin\Debug\net8.0\EjercicioRazorPag40_20253446.pdb
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.AssemblyInfo.cs
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.RazorAssemblyInfo.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.RazorAssemblyInfo.cs
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\bundle\EjercicioRazorPag40_20253446.styles.css
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\scopedcss\projectbundle\EjercicioRazorPag40_20253446.bundle.scp.css
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\refint\EjercicioRazorPag40_20253446.dll
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.pdb
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\EjercicioRazorPag40_20253446.genruntimeconfig.cache
+C:\Users\User\Documents\Profe Arcides 2026\PRACTICA 5\EjercicioRazorPag40_20253446\EjercicioRazorPag40_20253446\obj\Debug\net8.0\ref\EjercicioRazorPag40_20253446.dll

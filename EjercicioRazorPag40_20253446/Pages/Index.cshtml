@@ -1,0 +1,44 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Página 40";
+}
+
+<section class="mb-4">
+    <h1 class="display-5">Ejercicio Razor Página 40</h1>
+    <p class="lead">NIE 20253446</p>
+    <p>
+        Se agrega una nueva tarjeta debajo de la tarjeta de visitantes para mostrar la diferencia de días entre dos fechas.
+    </p>
+</section>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                Visitantes
+            </div>
+            <div class="card-body">
+                <h2 class="card-title">128</h2>
+                <p class="card-text">Cantidad de visitantes registrados en la página principal.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white">
+                Diferencia de días
+            </div>
+            <div class="card-body">
+                <h2 class="card-title">@Model.DiferenciaDias días</h2>
+                <p class="card-text">
+                    Fecha base: <strong>@Model.FechaBase.ToString("dd/MM/yyyy")</strong>
+                </p>
+                <p class="card-text">
+                    Fecha actual creada en OnGet(): <strong>@Model.FechaActual.ToString("dd/MM/yyyy")</strong>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

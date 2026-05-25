@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EjercicioRazorPag40_20253446/1.0.0": {
+        "runtime": {
+          "EjercicioRazorPag40_20253446.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EjercicioRazorPag40_20253446/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
